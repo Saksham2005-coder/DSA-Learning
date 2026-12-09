@@ -7,7 +7,7 @@
 | Problem ID | `leetcode:7` |
 | Difficulty | Medium |
 | Topic | Math |
-| Link | [Problem Statement](https://leetcode.com/problems/reverse-integer/submissions/1741353886/) |
+| Link | [Problem Statement](https://leetcode.com/problems/reverse-integer/) |
 | Languages | `cpp` |
 | Saved Date | 2026-12-09 |
 
