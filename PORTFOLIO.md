@@ -8,8 +8,8 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/Saksham)
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 13 |
-| Implementations stored | 13 |
+| Problems archived | 14 |
+| Implementations stored | 14 |
 | Platforms | 1 |
 | Languages | 1 |
 
@@ -17,10 +17,10 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/Saksham)
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
-| Easy | 5 | 38.5% |
-| Medium | 6 | 46.2% |
+| Easy | 5 | 35.7% |
+| Medium | 6 | 42.9% |
 | Hard | 0 | 0% |
-| Unknown | 2 | 15.4% |
+| Unknown | 3 | 21.4% |
 
 ## Statistics
 
@@ -32,29 +32,30 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/Saksham)
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Arrays | 6 | 46.2% |
-| Linked-List | 1 | 7.7% |
-| Math | 2 | 15.4% |
-| Strings | 1 | 7.7% |
-| Two-Pointers | 1 | 7.7% |
-| Uncategorized | 2 | 15.4% |
+| Arrays | 6 | 42.9% |
+| Linked-List | 1 | 7.1% |
+| Math | 2 | 14.3% |
+| Strings | 1 | 7.1% |
+| Two-Pointers | 1 | 7.1% |
+| Uncategorized | 3 | 21.4% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `cpp` | 13 | 100% |
+| `cpp` | 14 | 100% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
-| LeetCode | 13 |
+| LeetCode | 14 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| LeetCode | [Reverse Integer](./LeetCode/General/reverse-integer/solution.cpp) | Uncategorized | Unknown | `cpp` | 2026-12-11 |
 | LeetCode | [7. Reverse Integer](./LeetCode/Math/0007-reverse-integer/solution.cpp) | Math | Medium | `cpp` | 2026-12-09 |
 | LeetCode | [2. Add Two Numbers](./LeetCode/Linked-List/0002-add-two-numbers/solution.cpp) | Linked-List | Medium | `cpp` | 2026-12-09 |
 | LeetCode | [First Matching Character From Both Ends](./LeetCode/General/first-matching-character-from-both-ends/solution.cpp) | Uncategorized | Unknown | `cpp` | 2026-12-08 |
@@ -64,7 +65,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/Saksham)
 | LeetCode | [3289. The Two Sneaky Numbers of Digitville](./LeetCode/Arrays/3289-the-two-sneaky-numbers-of-digitville/solution.cpp) | Arrays | Easy | `cpp` | 2026-11-09 |
 | LeetCode | [1512. Number of Good Pairs](./LeetCode/Arrays/1512-number-of-good-pairs/solution.cpp) | Arrays | Easy | `cpp` | 2026-11-08 |
 | LeetCode | [1267. Count Servers that Communicate](./LeetCode/Arrays/1267-count-servers-that-communicate/solution.cpp) | Arrays | Medium | `cpp` | 2026-11-08 |
-| LeetCode | [3300. Minimum Element After Replacement With Digit Sum](./LeetCode/Arrays/3300-minimum-element-after-replacement-with-digit-sum/solution.cpp) | Arrays | Easy | `cpp` | 2026-11-07 |
 
 ## Repository Navigation
 
@@ -73,6 +73,6 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/Saksham)
 
 ---
 
-Last updated: 2026-12-09 (UTC)
+Last updated: 2026-12-11 (UTC)
 
 <!-- dsasync:portfolio-root -->
